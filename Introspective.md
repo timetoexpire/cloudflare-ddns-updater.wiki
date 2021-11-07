@@ -4,5 +4,5 @@ Started doing coding thing when I was lot younger and you where was still able t
 
 There is a good chance that we shall disagree. But please!, could we make a simple pack that it alright to disagree. There is nothing wrong in disagreeing. It only ever wrong when did not say what needed to said. But if you need to do name calling there you have already lost agrument with me. But if you really can not handle disagreement with myself you do need some extra support. As everything in life there are rickrolls and this one of those occasion that you are in luck there is a number you should call. It goes like 0118 999 881 999 119 7253. 
 
-Still searching for the legend that is the **Any Key** ???
+
 
