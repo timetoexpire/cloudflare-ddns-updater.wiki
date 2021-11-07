@@ -1,0 +1,3 @@
+This who I am...
+
+Started doing coding thing when I was lot younger and when was still able to see the stars in the sky at night. I like achieving things which would seam to be impossible to others. Put it this way if would indulge me for a moment, if I was President Kennedy I would not have set option of going to Moon, I would of instead said Mars. As such I keep falling upon my face. But as I am a first class fool that I am. I just can not help myself.
